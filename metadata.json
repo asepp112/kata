@@ -1,0 +1,6 @@
+{
+  "name": "KadoKata",
+  "description": "Studio kartu dan ucapan ulang tahun dalam Bahasa Indonesia lengkap dengan pratinjau amplop interaktif dan unduhan gambar PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
